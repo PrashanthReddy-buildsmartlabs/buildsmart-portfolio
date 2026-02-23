@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <title>BuildSmart.Labs | Premium Applications & Custom Dev</title>
+  <meta name="description"
+    content="Hire BuildSmart.Labs for premium web, mobile, and desktop applications. Pixel-perfect, performant, and built to scale by Bhanu Prasad Rao." />
+  <meta name="keywords"
+    content="React, Developer, Portfolio, Templates, Web Development, Mobile App, BuildSmart.Labs, Bhanu Prasad Rao" />
+
+  <!-- Open Graph for Social Sharing -->
+  <meta property="og:title" content="BuildSmart.Labs | Premium Dev" />
+  <meta property="og:description" content="Premium React templates and custom development by BuildSmart.Labs." />
+  <meta property="og:type" content="website" />
+
+  <!-- PWA -->
+  <link rel="manifest" href="/manifest.json" />
+  <meta name="theme-color" content="#D4AF37" />
+
+  <!-- Initial Theme Script to prevent flash of wrong theme -->
+  <script>
+    (function () {
+      try {
+        var localTheme = localStorage.getItem('theme');
+        if (localTheme === 'light') {
+          // Theme is light 
+        } else {
+          // Default to dark or user set dark
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) { }
+    })();
+  </script>
+</head>
+
+<body class="transition-colors duration-300">
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
